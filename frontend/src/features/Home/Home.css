@@ -1,0 +1,47 @@
+#Home {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border: 1px red solid;
+    height: 95vh;
+}
+
+#chatWindow {
+    height: 85%;
+    border: 1px green solid;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 10px;
+    overflow-y: scroll;
+}
+
+#chatWindow>div {
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    color: white;
+    width: max-content;
+    max-width: 65%;
+
+}
+
+#chatWindow .assistant {
+    background-color: black;
+    align-self: self-start;
+}
+
+#chatWindow .user {
+    background-color: rgb(12, 66, 12);
+    color: white;
+    align-self: self-end;
+}
+
+#messageInbox {
+    height: 15%;
+    border: 1px blue solid;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
